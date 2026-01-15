@@ -2,30 +2,24 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import { MagneticButton } from "@/components/effects";
 
 const socialLinks = [
   {
-    href: "https://github.com/yourusername",
+    href: "https://github.com/Novmbrain",
     icon: Github,
     label: "GitHub",
     color: "hover:text-white hover:bg-[#333]",
   },
   {
-    href: "https://linkedin.com/in/yourusername",
+    href: "https://www.linkedin.com/in/wenjie-fu/",
     icon: Linkedin,
     label: "LinkedIn",
     color: "hover:text-white hover:bg-[#0077B5]",
   },
   {
-    href: "https://twitter.com/yourusername",
-    icon: Twitter,
-    label: "Twitter",
-    color: "hover:text-white hover:bg-[#1DA1F2]",
-  },
-  {
-    href: "mailto:your@email.com",
+    href: "mailto:fuwenjiexidian@gmail.com",
     icon: Mail,
     label: "Email",
     color: "hover:text-white hover:bg-primary",

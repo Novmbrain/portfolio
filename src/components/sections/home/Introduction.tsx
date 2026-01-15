@@ -16,7 +16,7 @@ export function Introduction() {
         <div className="max-w-4xl mx-auto">
           {/* Main text */}
           <TextReveal className="text-2xl sm:text-3xl md:text-4xl font-medium leading-relaxed text-foreground mb-16">
-            I transform complex backend systems into seamless full-stack experiences. With years of building scalable APIs and microservices, I now bridge the gap between powerful backends and beautiful frontends.
+            Software Engineer with a passion for building enterprise-grade systems. From workflow orchestration at Murex to search optimization at Amazon, I deliver scalable solutions that drive real business impact.
           </TextReveal>
 
           {/* Tech Stack */}

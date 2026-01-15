@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { ArrowDown, Github, Mail } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { MagneticButton, ParticleField, MouseGlow } from "@/components/effects";
 
@@ -37,10 +37,9 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6"
           >
-            <span className="block text-foreground">Backend Engineer</span>
+            <span className="block text-foreground">Wenjie FU</span>
             <span className="block mt-2">
-              <span className="text-muted-foreground">→</span>{" "}
-              <span className="text-primary">Full Stack Developer</span>
+              <span className="text-primary">Software Engineer</span>
             </span>
           </motion.h1>
 
@@ -51,9 +50,9 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-lg sm:text-xl text-muted-foreground max-w-2xl mb-10"
           >
-            Building high-performance systems with Go, Python, and Node.js.
+            Software Engineer at Murex, Paris. Building enterprise-grade financial systems.
             <br className="hidden sm:block" />
-            Now crafting beautiful user experiences with React and Next.js.
+            Ex-Amazon, MathWorks. Master from IMT Atlantique.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -73,7 +72,7 @@ export function Hero() {
 
             <MagneticButton
               as="a"
-              href="https://github.com/yourusername"
+              href="https://github.com/Novmbrain"
               className="bg-muted text-foreground hover:bg-muted/80"
             >
               <Github className="w-4 h-4 mr-2" />
@@ -82,7 +81,16 @@ export function Hero() {
 
             <MagneticButton
               as="a"
-              href="mailto:your@email.com"
+              href="https://www.linkedin.com/in/wenjie-fu/"
+              className="border border-border hover:bg-muted"
+            >
+              <Linkedin className="w-4 h-4 mr-2" />
+              LinkedIn
+            </MagneticButton>
+
+            <MagneticButton
+              as="a"
+              href="mailto:fuwenjiexidian@gmail.com"
               className="border border-border hover:bg-muted"
             >
               <Mail className="w-4 h-4 mr-2" />

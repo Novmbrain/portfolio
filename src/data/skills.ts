@@ -10,38 +10,34 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: "Backend",
+    title: "Languages",
     skills: [
-      { name: "Go" },
-      { name: "Python" },
-      { name: "Node.js" },
       { name: "Java" },
-      { name: "PostgreSQL" },
-      { name: "MongoDB" },
-      { name: "Redis" },
-      { name: "GraphQL" },
+      { name: "Python" },
+      { name: "TypeScript" },
+      { name: "JavaScript" },
+      { name: "SQL" },
     ],
   },
   {
-    title: "Frontend",
+    title: "Frameworks & Tools",
     skills: [
+      { name: "Spring" },
       { name: "React" },
       { name: "Next.js" },
-      { name: "TypeScript" },
-      { name: "Tailwind CSS" },
-      { name: "Framer Motion" },
-      { name: "Three.js" },
+      { name: "JUnit" },
+      { name: "Jenkins" },
+      { name: "Git" },
     ],
   },
   {
-    title: "DevOps",
+    title: "Cloud & DevOps",
     skills: [
-      { name: "Docker" },
-      { name: "Kubernetes" },
       { name: "AWS" },
       { name: "CI/CD" },
-      { name: "Terraform" },
+      { name: "Docker" },
       { name: "Linux" },
+      { name: "Test Driven Development" },
     ],
   },
 ];

@@ -41,19 +41,27 @@ export function ExperienceTimeline() {
             {/* Content */}
             <div className="bg-card border border-border rounded-xl p-6 hover:border-primary/50 transition-colors">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-2">
-                <h3 className="text-lg font-semibold text-foreground">
-                  {exp.role}
-                </h3>
+                <div className="flex items-center gap-2">
+                  <h3 className="text-lg font-semibold text-foreground">
+                    {exp.role}
+                  </h3>
+                  {exp.type === "internship" && (
+                    <span className="px-2 py-0.5 text-xs bg-muted rounded text-muted-foreground">
+                      Internship
+                    </span>
+                  )}
+                </div>
                 <span className="text-sm text-muted-foreground">
                   {exp.period}
                 </span>
               </div>
 
-              <p className="text-primary font-medium mb-3">{exp.company}</p>
+              <p className="text-primary font-medium">{exp.company}</p>
+              <p className="text-sm text-muted-foreground mb-3">{exp.location}</p>
 
               <p className="text-muted-foreground mb-4">{exp.description}</p>
 
-              <ul className="space-y-2">
+              <ul className="space-y-2 mb-4">
                 {exp.highlights.map((highlight, hIndex) => (
                   <li
                     key={hIndex}
@@ -64,6 +72,18 @@ export function ExperienceTimeline() {
                   </li>
                 ))}
               </ul>
+
+              {/* Skills */}
+              <div className="flex flex-wrap gap-2">
+                {exp.skills.map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-2 py-1 text-xs bg-primary/10 text-primary rounded"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
             </div>
           </motion.div>
         ))}

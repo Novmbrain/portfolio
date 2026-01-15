@@ -32,21 +32,26 @@ export default function AboutPage() {
             {/* Bio */}
             <div className="lg:col-span-2 flex flex-col justify-center">
               <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-                Hi! I&apos;m a <span className="text-foreground font-medium">Backend Engineer</span> with
-                a passion for building scalable systems and high-performance APIs.
-                After years of crafting robust server-side solutions, I&apos;m now expanding
-                my expertise into <span className="text-primary font-medium">Full Stack Development</span>.
+                Hi! I&apos;m <span className="text-foreground font-medium">Wenjie FU</span>, a
+                Software Engineer at <span className="text-primary font-medium">Murex</span> in Paris,
+                building enterprise-grade financial software for the MX.3 platform.
               </p>
 
               <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-                I believe that the best products are built when you understand both
-                ends of the stack. My backend experience gives me unique insights into
-                building frontends that work seamlessly with APIs and databases.
+                My journey includes impactful experiences at <span className="text-foreground font-medium">Amazon</span> where
+                I built language detection features that improved search performance by 15% in MENA markets,
+                and at <span className="text-foreground font-medium">MathWorks</span> developing automated testing frameworks.
+              </p>
+
+              <p className="text-lg text-muted-foreground leading-relaxed mb-4">
+                I hold a Master&apos;s degree in Computer Science from <span className="text-foreground font-medium">IMT Atlantique</span> (France)
+                and a Bachelor&apos;s from <span className="text-foreground font-medium">Xidian University</span> (China).
+                I&apos;m fluent in English, French (DELF B2), and Chinese.
               </p>
 
               <p className="text-lg text-muted-foreground leading-relaxed">
-                When I&apos;m not coding, you can find me exploring new technologies,
-                contributing to open source projects, or writing about my learning journey.
+                I&apos;m passionate about clean code, test-driven development, and building
+                systems that scale. Always eager to learn and take on new challenges.
               </p>
             </div>
           </div>
